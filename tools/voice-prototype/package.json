@@ -21,22 +21,22 @@
     "@livekit/agents-plugin-silero": "1.9.5",
     "@livekit/agents-plugin-soniox": "1.9.5",
     "@livekit/rtc-node": "1.2.1",
-    "@supabase/supabase-js": "^2.119.0",
-    "@tanstack/react-virtual": "^3.14.26",
-    "i18next": "^26.7.1",
-    "livekit-server-sdk": "2.19.2",
-    "onnxruntime-node": "1.30.0",
-    "openai": "6.49.0",
-    "react-i18next": "^17.1.12"
+    "@supabase/supabase-js": "^2.119.2",
+    "@tanstack/react-virtual": "^3.14.28",
+    "i18next": "^27.2.6",
+    "livekit-server-sdk": "2.20.1",
+    "onnxruntime-node": "1.31.1",
+    "openai": "7.63.0",
+    "react-i18next": "^18.0.3"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
-    "@vitejs/plugin-react": "^6.2.1",
-    "eslint": "^10.14.0",
+    "@types/node": "26.6.6",
+    "@vitejs/plugin-react": "^6.3.0",
+    "eslint": "^10.15.0",
     "globals": "^17.14.0",
-    "typescript": "5.6.3",
-    "typescript-eslint": "^8.72.1",
-    "vite": "^8.3.6"
+    "typescript": "7.0.2",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.3.8"
   },
   "overrides": {
     "onnxruntime-node": {
